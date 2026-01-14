@@ -1,0 +1,109 @@
+{
+  "personal": {
+    "name": "Boško Nikolić",
+    "title": "Frontend & Web Developer",
+    "avatar": "/images/portfolio.JPG",
+    "resumeUrl": "/Bosko-Nikolic.pdf",
+    "about": "Hello! I'm Boško Nikolić. I am passionate about Frontend & Web Development tools such as JavaScript, HTML, CSS.",
+    "details": {
+      "age": 28,
+      "email": "boskonikolic1998@gmail.com",
+      "phone": "+381 60 49 333 04",
+      "address": "Zemun, Belgrade, Serbia"
+    }
+  },
+  "socials": [
+    {
+      "platform": "LinkedIn",
+      "url": "https://www.linkedin.com/in/bo%C5%A1ko-nikoli%C4%87-49aa44196/",
+      "icon": "linkedin"
+    },
+    {
+      "platform": "Facebook",
+      "url": "https://www.facebook.com/bosko.nikolic.5/",
+      "icon": "facebook"
+    },
+    {
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/bosko_nikolic/",
+      "icon": "instagram"
+    },
+    {
+      "platform": "GitHub",
+      "url": "https://github.com/Bosko998",
+      "icon": "github"
+    }
+  ],
+  "skills": {
+    "primary": [
+      { "name": "HTML", "level": 95 },
+      { "name": "CSS", "level": 85 },
+      { "name": "JavaScript", "level": 75 }
+    ],
+    "secondary": [
+      { "name": "Bootstrap", "level": 90 },
+      { "name": "SASS", "level": 80 },
+      { "name": "Firebase", "level": 75 }
+    ]
+  },
+  "experience": [
+    {
+      "role": "Frontend Developer",
+      "company": "Self Employed Freelance",
+      "startDate": "2022-01",
+      "endDate": "Present",
+      "description": [
+        "Designing and coding websites and web applications using HTML, CSS, and JavaScript.",
+        "Assisting in designing and maintaining websites such as Melt.rs and Zimland.rs."
+      ]
+    },
+    {
+      "role": "WordPress Developer Intern",
+      "company": "CodeIT",
+      "startDate": "2021-04",
+      "endDate": "2021-12",
+      "description": [
+        "Implemented WordPress plugins and themes.",
+        "Maintained reusable and well-documented code.",
+        "Handled website migrations, security, SEO, and troubleshooting."
+      ]
+    },
+    {
+      "role": "Digital Marketing Intern",
+      "company": "Comtrade Group",
+      "startDate": "2019-05",
+      "endDate": "2019-06",
+      "description": [
+        "Created and managed marketing campaigns using Google Ads, Analytics, and social media tools."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Computer Science",
+      "institution": "Comtrade College",
+      "startYear": 2016,
+      "endYear": 2019,
+      "description": "Focused on programming, algorithms, data structures, e-commerce, business information systems, and information technologies."
+    },
+    {
+      "degree": "Economics School",
+      "institution": "Nada Dimić, Zemun",
+      "startYear": 2012,
+      "endYear": 2016,
+      "description": "Financial administration with knowledge in management, accounting, and statistics."
+    }
+  ],
+  "contact": {
+    "email": "boskonikolic1998@gmail.com",
+    "phone": "+381 60 49 333 04",
+    "address": "Zemun, Belgrade, Serbia",
+    "form": {
+      "endpoint": "https://formsubmit.co/boskonikolic1998@gmail.com",
+      "successRedirect": "/thankyou"
+    }
+  },
+  "footer": {
+    "copyright": "© Boško Nikolić. All rights reserved."
+  }
+}
